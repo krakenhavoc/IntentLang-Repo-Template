@@ -1,0 +1,12 @@
+{
+  "files.associations": {
+    "*.intent": "intent"
+  },
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "[intent]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.wordWrap": "on"
+  }
+}

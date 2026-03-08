@@ -1,0 +1,25 @@
+{
+  "name": "IntentLang Project",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/devcontainers/features/rust:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "files.associations": {
+          "*.intent": "intent"
+        }
+      },
+      "extensions": []
+    }
+  },
+  "postCreateCommand": "cargo install intent-cli && echo 'IntentLang CLI installed. Run: intent check specs/my_app.intent'",
+  "remoteUser": "vscode",
+  "remoteEnv": {
+    "CLAUDE_LOCAL_CONFIG": "${containerWorkspaceFolder}/.claude"
+  }
+}

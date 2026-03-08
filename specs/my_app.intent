@@ -1,0 +1,29 @@
+module MyApp
+
+--- Your application spec goes here.
+--- Define entities, actions, invariants, and edge cases.
+--- Run `intent check specs/my_app.intent` to validate.
+
+// Start by defining your domain entities:
+
+// entity User {
+//   id: UUID
+//   name: String
+//   email: Email
+//   status: Active | Suspended
+//   created_at: DateTime
+// }
+
+// Then define actions with contracts:
+
+// action CreateUser {
+//   name: String
+//   email: Email
+//
+//   ensures {
+//     exists u: User =>
+//       u.name == name &&
+//       u.email == email &&
+//       u.status == Active
+//   }
+// }
